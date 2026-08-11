@@ -3,6 +3,9 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+const asset = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+
 export default function App() {
   return (
     <div className="min-h-screen bg-gray-900">
@@ -57,7 +60,7 @@ export default function App() {
           </div>
           <div className="flex-1 flex items-center justify-center relative min-w-[340px] min-h-[340px]">
             <div className="absolute rounded-full bg-gray-800 opacity-60 w-[420px] h-[420px] z-0"></div>
-            <img src="/mohib.jpg" alt="Muhammad Moheeb profile" className="relative z-10 w-[340px] h-[340px] rounded-full object-cover grayscale shadow-2xl border-4 border-gray-700" />
+            <img src={asset('/mohib.jpg')} alt="Muhammad Moheeb profile" className="relative z-10 w-[340px] h-[340px] rounded-full object-cover grayscale shadow-2xl border-4 border-gray-700" />
             <span className="absolute left-8 top-1/2 -translate-y-1/2 w-6 h-6 bg-green-400 rounded-full z-20"></span>
             <span className="absolute right-8 top-1/2 -translate-y-1/2 w-6 h-6 bg-green-400 rounded-full z-20"></span>
           </div>
@@ -155,7 +158,7 @@ export default function App() {
           </div>
           <div className="hidden md:flex flex-1 justify-end items-center pl-8">
             {/* Illustration placeholder: Add SVG or image here if desired */}
-            <img src="/stack.svg" alt="Tech Stack Illustration" className="w-[420px] max-w-full" />
+            <img src={asset('/stack.svg')} alt="Tech Stack Illustration" className="w-[420px] max-w-full" />
           </div>
         </section>
         <section id="projects" className="p-10">
@@ -163,7 +166,7 @@ export default function App() {
           <div className="grid md:grid-cols-2 gap-6">
             {/* Unique Live */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[320px]">
-              <img src="/uniq_live.jpeg" alt="Unique Live App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
+              <img src={asset('/uniq_live.jpeg')} alt="Unique Live App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
               <h3 className="text-xl font-bold mb-2">Unique Live</h3>
               <p className="text-gray-400 mb-2">A live streaming platform for unique experiences and real-time engagement. Connect, broadcast, and interact with your audience instantly.</p>
               <div className="flex gap-2 mt-2 mt-auto">
@@ -172,7 +175,7 @@ export default function App() {
             </div>
             {/* ONE | ون */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[320px]">
-              <img src="/one_app.png" alt="ONE | ون App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
+              <img src={asset('/one_app.png')} alt="ONE | ون App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
               <h3 className="text-xl font-bold mb-2">ONE | ون</h3>
               <p className="text-gray-400 mb-2">All-in-one lifestyle app for shopping, booking services, ordering food and groceries, and tracking orders live. Enjoy secure payments, personalized recommendations, and seamless convenience across multiple cities.</p>
               <div className="flex gap-2 mt-2 mt-auto">
@@ -181,7 +184,7 @@ export default function App() {
             </div>
             {/* ONE Biz */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[420px]">
-              <img src="/one_biz.png" alt="One Biz App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
+              <img src={asset('/one_biz.png')} alt="One Biz App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
               <h3 className="text-xl font-bold mb-2">ONE Biz | ون بز</h3>
               <p className="text-gray-400 mb-2">All-in-one business platform for selling products, services, bookings, and tickets. Real-time order notifications, inventory management, and customer promotions. Designed for seamless business operations and instant updates.</p>
               <div className="flex gap-2 mt-2 mt-auto">
@@ -191,7 +194,7 @@ export default function App() {
             </div>
             {/* Inlinker */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[420px]">
-              <img src="/inlinker.jpg" alt="Inlinker App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
+              <img src={asset('/inlinker.jpg')} alt="Inlinker App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
               <h3 className="text-xl font-bold mb-2">Inlinker</h3>
               <p className="text-gray-400 mb-2">InLinker connects brands with content creators and influencers. Discover the right creators for your campaigns, search with AI, direct message without middlemen, post jobs, and pay securely with smooth delivery. Collaboration made faster, safer, and more effective.</p>
               <div className="flex gap-2 mt-2 mt-auto">
@@ -201,7 +204,7 @@ export default function App() {
             </div>
             {/* Evoke AI */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min_h-[420px]">
-              <img src="/evokeAi.png" alt="Evoke AI App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
+              <img src={asset('/evokeAi.png')} alt="Evoke AI App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
               <h3 className="text-xl font-bold mb-2">Evoke AI: AI Photo & PDF Tools</h3>
               <p className="text-gray-400 mb-2">A powerful app for AI-driven photo editing and PDF tools. Remove backgrounds, enhance images, and manage documents with advanced AI features. Fast, secure, and easy to use for all your creative and productivity needs.</p>
               <div className="flex gap-2 mt-2 mt-auto">
@@ -211,7 +214,7 @@ export default function App() {
             </div>
             {/* Skylink TV */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[420px]">
-              <img src="/skylink.webp" alt="Skylink TV App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
+              <img src={asset('/skylink.webp')} alt="Skylink TV App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
               <h3 className="text-xl font-bold mb-2">Skylink TV</h3>
               <p className="text-gray-400 mb-2">Access full channel lineup via IPTV on a modern platform, exclusively for verified Skylink users.</p>
               <p className="text-gray-400 mb-2">Skylink TV delivers next-generation IPTV streaming exclusively for Skylink customers, offering access to all channels seamlessly.</p>
@@ -221,7 +224,7 @@ export default function App() {
             </div>
             {/* DapUp */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[420px]">
-              <img src="/dapup.png" alt="DapUp App" className="rounded mb-4 shadow-lg w-full aspect-video object-cover" />
+              <img src={asset('/dapup.png')} alt="DapUp App" className="rounded mb-4 shadow-lg w-full aspect-video object-cover" />
               <h3 className="text-xl font-bold mb-2">DapUp</h3>
               <p className="text-gray-400 mb-2">Location-based social app to discover mutual contacts, chat one-to-one or in groups, and see who’s around you. Features real-time maps, moments, and secure messaging for instant connections.</p>
               <div className="flex gap-2 mt-2 mt-auto">
@@ -231,7 +234,7 @@ export default function App() {
             </div>
             {/* Insaf App */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[420px]">
-              <img src="/insaff.webp" alt="Insaf App" className="rounded mb-4 shadow-lg w-full aspect-video object-cover" />
+              <img src={asset('/insaff.webp')} alt="Insaf App" className="rounded mb-4 shadow-lg w-full aspect-video object-cover" />
               <h3 className="text-xl font-bold mb-2">Insaf App</h3>
               <p className="text-gray-400 mb-2">A legal services platform to find lawyers, track cases, share documents securely, and communicate via encrypted messaging. Manage payments, appointments, and access legal help easily and securely—all in one app.</p>
               <div className="flex gap-2 mt-2 mt-auto">
@@ -241,7 +244,7 @@ export default function App() {
             </div>
             {/* SheDrives */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[420px]">
-              <img src="/shedrives.png" alt="SheDrives App" className="rounded mb-4 shadow-lg w-full aspect-video object-cover" />
+              <img src={asset('/shedrives.png')} alt="SheDrives App" className="rounded mb-4 shadow-lg w-full aspect-video object-cover" />
               <h3 className="text-xl font-bold mb-2">SheDrives</h3>
               <p className="text-gray-400 mb-2">A women-only ride-sharing platform focused on safety, trust, and empowerment. Features verified drivers, real-time tracking with SOS, transparent pricing, ratings, and 24/7 support for secure, private rides.</p>
               <div className="flex gap-2 mt-2 mt-auto">
@@ -251,7 +254,7 @@ export default function App() {
             </div>
             {/* Coaches Login for BMLC */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[420px]">
-              <img src="/bemylife.webp" alt="Coaches Login for BMLC App" className="rounded mb-4 shadow-lg w-full aspect-video object-cover" />
+              <img src={asset('/bemylife.webp')} alt="Coaches Login for BMLC App" className="rounded mb-4 shadow-lg w-full aspect-video object-cover" />
               <h3 className="text-xl font-bold mb-2">Coaches Login for BMLC</h3>
               <p className="text-gray-400 mb-2">Set custom rates, manage appointments, engage clients 1-on-1, track earnings, and build personalized profiles to grow your coaching practice.</p>
               <p className="text-gray-400 mb-2">A dedicated platform for certified life coaches to connect, schedule, and guide clients via secure chat and voice calls with flexible pricing.</p>
@@ -262,7 +265,7 @@ export default function App() {
             </div>
             {/* Be My Life Coach */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[420px]">
-              <img src="/bemylife.webp" alt="Be My Life Coach App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
+              <img src={asset('/bemylife.webp')} alt="Be My Life Coach App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
               <h3 className="text-xl font-bold mb-2">Be My Life Coach</h3>
               <p className="text-gray-400 mb-2">Browse verified coaches by specialty and availability, connect instantly or schedule sessions, pay as you go, and enjoy private, flexible coaching anytime.</p>
               <p className="text-gray-400 mb-2">Be My Life Coach connects you instantly with certified life coaches via secure voice calls or messaging—no waitlists, no subscriptions, just on-demand support.</p>
@@ -273,7 +276,7 @@ export default function App() {
             </div>
             {/* Skylink TV */}
             <div className="border border-gray-700 p-6 rounded-sm bg-gray-800 flex flex-col justify-between min-h-[420px]">
-              <img src="/skylink.webp" alt="Skylink TV App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
+              <img src={asset('/skylink.webp')} alt="Skylink TV App" className="rounded mb-4 shadow-lg w-full h-48 object-cover" />
               <h3 className="text-xl font-bold mb-2">Skylink TV</h3>
               <p className="text-gray-400 mb-2">Access full channel lineup via IPTV on a modern platform, exclusively for verified Skylink users.</p>
               <p className="text-gray-400 mb-2">Skylink TV delivers next-generation IPTV streaming exclusively for Skylink customers, offering access to all channels seamlessly.</p>
