@@ -8,9 +8,11 @@ export const DEFAULT_IMAGE = `${SITE_URL}/profile.jpg`;
 export const DEFAULT_KEYWORDS =
   'hire Flutter developer, Flutter developer, cross-platform mobile app development, Android iOS developer, remote Flutter engineer, Mobile Backend Team Lead, Node.js NestJS Firebase, Google Play App Store, AI mobile app, Muhammad Moheeb';
 
+/** Canonical URLs with trailing slash (same style as GarageFlow sitemap). */
 export function absoluteUrl(path: string) {
-  const clean = path.startsWith('/') ? path : `/${path}`;
-  return `${SITE_URL}${clean === '/' ? '/' : clean.replace(/\/$/, '')}`;
+  if (!path || path === '/') return `${SITE_URL}/`;
+  const clean = path.replace(/^\/+|\/+$/g, '');
+  return `${SITE_URL}/${clean}/`;
 }
 
 export function homeSection(id: string) {

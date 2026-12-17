@@ -1,8 +1,8 @@
 /**
  * Discovery files for Google Search Console + AI search engines.
- * Writes into public/ (copied to dist by Vite) and can re-copy after build.
+ * sitemap.xml format matches a flat GarageFlow-style urlset (loc + lastmod + changefreq + priority).
  */
-import { writeFileSync, copyFileSync, existsSync, mkdirSync } from 'node:fs';
+import { writeFileSync, copyFileSync, existsSync, mkdirSync, unlinkSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { posts } from '../src/data/posts';
@@ -16,18 +16,25 @@ const today = new Date().toISOString().slice(0, 10);
 
 mkdirSync(pub, { recursive: true });
 
+/** Trailing-slash URLs like https://garageflowpos.com/sitemap.xml */
+function pageUrl(path: string) {
+  if (path === '/' || path === '') return `${SITE}/`;
+  const clean = path.replace(/^\/+|\/+$/g, '');
+  return `${SITE}/${clean}/`;
+}
+
 const pages = [
-  { loc: `${SITE}/`, lastmod: today, changefreq: 'weekly', priority: '1.0' },
-  { loc: `${SITE}/blog`, lastmod: today, changefreq: 'daily', priority: '0.9' },
+  { loc: pageUrl('/'), lastmod: today, changefreq: 'weekly', priority: '1.0' },
+  { loc: pageUrl('/blog'), lastmod: today, changefreq: 'weekly', priority: '0.75' },
   ...posts.map(p => ({
-    loc: `${SITE}/blog/${p.slug}`,
-    lastmod: p.date,
+    loc: pageUrl(`/blog/${p.slug}`),
+    lastmod: p.date || today,
     changefreq: 'monthly' as const,
-    priority: '0.8',
+    priority: '0.65',
   })),
 ];
 
-const sitemapPages = `<?xml version="1.0" encoding="UTF-8"?>
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages
   .map(
@@ -48,10 +55,11 @@ const sitemapImages = `<?xml version="1.0" encoding="UTF-8"?>
 ${posts
   .map(p => {
     const seo = getPostSeo(p);
+    const img = p.image.startsWith('http') ? p.image : `${SITE}${p.image.startsWith('/') ? p.image : `/${p.image}`}`;
     return `  <url>
-    <loc>${SITE}/blog/${p.slug}</loc>
+    <loc>${pageUrl(`/blog/${p.slug}`)}</loc>
     <image:image>
-      <image:loc>${p.image.startsWith('http') ? p.image : `${SITE}${p.image}`}</image:loc>
+      <image:loc>${img}</image:loc>
       <image:title>${escapeXml(seo.title)}</image:title>
       <image:caption>${escapeXml(seo.description)}</image:caption>
     </image:image>
@@ -61,78 +69,78 @@ ${posts
 </urlset>
 `;
 
-const sitemapIndex = `<?xml version="1.0" encoding="UTF-8"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap>
-    <loc>${SITE}/sitemap-pages.xml</loc>
-    <lastmod>${today}</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>${SITE}/sitemap-images.xml</loc>
-    <lastmod>${today}</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>${SITE}/sitemap.xml</loc>
-    <lastmod>${today}</lastmod>
-  </sitemap>
-</sitemapindex>
-`;
+const robots = `# Muhammad Moheeb — robots.txt
+# ${SITE}
+#
+# Note: a named user-agent group fully replaces the "*" group for that bot,
+# so every group below repeats Allow on purpose.
 
-/** Combined sitemap (GSC often wants one clear URL). */
-const sitemapAll = sitemapPages;
-
-const robots = `User-agent: *
+User-agent: *
 Allow: /
 
-# Google
+# --- Search engines ---
+
 User-agent: Googlebot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Bingbot
 Allow: /
 
-# AI / LLM crawlers (AI search & answers)
+User-agent: Googlebot-Image
+Allow: /
+
+# --- AI assistants and answer engines ---
+
 User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: anthropic-ai
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 User-agent: Applebot-Extended
 Allow: /
 
-User-agent: Bytespider
+User-agent: Amazonbot
 Allow: /
 
-User-agent: CCBot
+User-agent: meta-externalagent
 Allow: /
 
 Sitemap: ${SITE}/sitemap.xml
-Sitemap: ${SITE}/sitemap-index.xml
-Sitemap: ${SITE}/sitemap-pages.xml
-Sitemap: ${SITE}/sitemap-images.xml
 `;
 
 const llms = `# Muhammad Moheeb
 > Mobile & Backend Team Lead · Hire Flutter developer for Android & iOS apps worldwide.
 
-Muhammad Moheeb builds production Flutter, Dart, Node.js, NestJS and Firebase apps (30+ live on Google Play and the App Store). Hybrid or remote. Contact: code.moheeb@gmail.com · https://moheebdev.github.io/
+Muhammad Moheeb builds production Flutter, Dart, Node.js, NestJS and Firebase apps (30+ live on Google Play and the App Store). Hybrid or remote. Contact: code.moheeb@gmail.com · ${SITE}/
 
 ## Site
 - [Home / Portfolio](${SITE}/): Flutter developer portfolio, services, projects, experience
-- [Guides](${SITE}/blog): Practical Flutter, mobile, backend, AI and hiring guides
+- [Guides](${pageUrl('/blog')}): Practical Flutter, mobile, backend, AI and hiring guides
 - [RSS feed](${SITE}/rss.xml): Blog RSS for readers and crawlers
 - [Sitemap](${SITE}/sitemap.xml): All indexable URLs for Google Search Console
 
@@ -140,7 +148,7 @@ Muhammad Moheeb builds production Flutter, Dart, Node.js, NestJS and Firebase ap
 ${posts
   .map(p => {
     const seo = getPostSeo(p);
-    return `- [${seo.title}](${SITE}/blog/${p.slug}): ${seo.description}`;
+    return `- [${seo.title}](${pageUrl(`/blog/${p.slug}`)}): ${seo.description}`;
   })
   .join('\n')}
 
@@ -164,7 +172,7 @@ ${posts
       .join('\n\n');
     return `# ${seo.title}
 
-URL: ${SITE}/blog/${p.slug}
+URL: ${pageUrl(`/blog/${p.slug}`)}
 Keywords: ${seo.keywords}
 Date: ${p.date}
 Tag: ${p.tag}
@@ -182,7 +190,7 @@ const rssItems = posts
   .sort((a, b) => b.date.localeCompare(a.date))
   .map(p => {
     const seo = getPostSeo(p);
-    const link = `${SITE}/blog/${p.slug}`;
+    const link = pageUrl(`/blog/${p.slug}`);
     return `    <item>
       <title>${escapeXml(seo.title)}</title>
       <link>${link}</link>
@@ -198,7 +206,7 @@ const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Muhammad Moheeb — Flutter, Mobile & Backend Guides</title>
-    <link>${SITE}/blog</link>
+    <link>${pageUrl('/blog')}</link>
     <description>Guides on hiring a Flutter developer, Flutter performance, APIs, Firebase, AI features, and store release.</description>
     <language>en-us</language>
     <lastBuildDate>${toRfc822(today)}</lastBuildDate>
@@ -223,10 +231,8 @@ function toRfc822(isoDate: string) {
 }
 
 const files: Record<string, string> = {
-  'sitemap.xml': sitemapAll,
-  'sitemap-pages.xml': sitemapPages,
+  'sitemap.xml': sitemapXml,
   'sitemap-images.xml': sitemapImages,
-  'sitemap-index.xml': sitemapIndex,
   'robots.txt': robots,
   'llms.txt': llms,
   'llms-full.txt': llmsFull,
@@ -238,7 +244,17 @@ for (const [name, content] of Object.entries(files)) {
   console.log(`public/${name}`);
 }
 
-/** If dist exists (post-vite), mirror discovery files there too. */
+/** Drop legacy multi-file sitemaps so GSC only sees one clean urlset. */
+for (const stale of ['sitemap-index.xml', 'sitemap-pages.xml']) {
+  for (const dir of [pub, join(root, 'dist')]) {
+    const p = join(dir, stale);
+    if (existsSync(p)) {
+      unlinkSync(p);
+      console.log(`removed ${p}`);
+    }
+  }
+}
+
 const dist = join(root, 'dist');
 if (existsSync(dist)) {
   for (const name of Object.keys(files)) {
@@ -247,4 +263,4 @@ if (existsSync(dist)) {
   console.log('mirrored → dist/');
 }
 
-console.log(`Discovery: ${pages.length} URLs, ${posts.length} image entries, llms.txt + RSS`);
+console.log(`Discovery: ${pages.length} URLs in sitemap.xml (GarageFlow-style), ${posts.length} image entries`);

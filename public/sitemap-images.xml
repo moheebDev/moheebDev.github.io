@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://moheebdev.github.io/blog/hire-flutter-developer</loc>
+    <loc>https://moheebdev.github.io/blog/hire-flutter-developer/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/hire-flutter-developer.jpg</image:loc>
       <image:title>How to Hire a Flutter Developer (Remote Worldwide)</image:title>
@@ -10,7 +10,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/cross-platform-mobile-app-development-flutter</loc>
+    <loc>https://moheebdev.github.io/blog/cross-platform-mobile-app-development-flutter/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/cross-platform-mobile-app-development-flutter.jpg</image:loc>
       <image:title>Cross-Platform Mobile App Development with Flutter</image:title>
@@ -18,7 +18,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/hire-remote-mobile-app-developer</loc>
+    <loc>https://moheebdev.github.io/blog/hire-remote-mobile-app-developer/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/hire-remote-mobile-app-developer.jpg</image:loc>
       <image:title>How to Hire a Remote Mobile App Developer</image:title>
@@ -26,7 +26,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/fix-play-store-app-store-rejection</loc>
+    <loc>https://moheebdev.github.io/blog/fix-play-store-app-store-rejection/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-play-store-app-store-rejection.jpg</image:loc>
       <image:title>Fix Google Play or App Store Rejection</image:title>
@@ -34,7 +34,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/fix-flutter-app-crash-white-screen</loc>
+    <loc>https://moheebdev.github.io/blog/fix-flutter-app-crash-white-screen/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-flutter-app-crash-white-screen.jpg</image:loc>
       <image:title>Fix Flutter Crash or White Screen</image:title>
@@ -42,7 +42,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/fix-slow-flutter-app-and-battery-drain</loc>
+    <loc>https://moheebdev.github.io/blog/fix-slow-flutter-app-and-battery-drain/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-slow-flutter-app-and-battery-drain.jpg</image:loc>
       <image:title>Fix Slow Flutter App, Jank and Battery Drain</image:title>
@@ -50,7 +50,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/fix-push-notifications-not-working</loc>
+    <loc>https://moheebdev.github.io/blog/fix-push-notifications-not-working/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-push-notifications-not-working.jpg</image:loc>
       <image:title>Fix Flutter Push Notifications (FCM &amp; APNs)</image:title>
@@ -58,7 +58,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/fix-flutter-build-failures</loc>
+    <loc>https://moheebdev.github.io/blog/fix-flutter-build-failures/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-flutter-build-failures.jpg</image:loc>
       <image:title>Fix Flutter Build Failed: Gradle, Xcode, CocoaPods</image:title>
@@ -66,7 +66,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/fix-api-errors-timeouts-500</loc>
+    <loc>https://moheebdev.github.io/blog/fix-api-errors-timeouts-500/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-api-errors-timeouts-500.jpg</image:loc>
       <image:title>Fix API Timeouts, 401 and 500 Errors in Apps</image:title>
@@ -74,7 +74,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/fix-firebase-auth-issues</loc>
+    <loc>https://moheebdev.github.io/blog/fix-firebase-auth-issues/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-firebase-auth-issues.jpg</image:loc>
       <image:title>Fix Firebase Auth: Google, Apple Sign-In, OTP</image:title>
@@ -82,7 +82,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/backend-nestjs-nodejs-for-flutter</loc>
+    <loc>https://moheebdev.github.io/blog/backend-nestjs-nodejs-for-flutter/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/backend-nestjs-nodejs-for-flutter.jpg</image:loc>
       <image:title>Backend for Flutter: Node.js, NestJS and Firebase</image:title>
@@ -90,7 +90,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/fix-database-indexes-and-slow-queries</loc>
+    <loc>https://moheebdev.github.io/blog/fix-database-indexes-and-slow-queries/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-database-indexes-and-slow-queries.jpg</image:loc>
       <image:title>Fix Slow App Database: Indexes and Queries</image:title>
@@ -98,7 +98,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/aso-google-play-app-store-seo</loc>
+    <loc>https://moheebdev.github.io/blog/aso-google-play-app-store-seo/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/aso-google-play-app-store-seo.jpg</image:loc>
       <image:title>ASO: Make Your App Findable on Play &amp; App Store</image:title>
@@ -106,7 +106,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/seo-for-app-landing-pages</loc>
+    <loc>https://moheebdev.github.io/blog/seo-for-app-landing-pages/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/seo-for-app-landing-pages.jpg</image:loc>
       <image:title>SEO for App Landing Pages That Convert</image:title>
@@ -114,7 +114,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/keyword-research-for-apps-and-saas</loc>
+    <loc>https://moheebdev.github.io/blog/keyword-research-for-apps-and-saas/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/keyword-research-for-apps-and-saas.jpg</image:loc>
       <image:title>Keyword Research for Apps and SaaS Listings</image:title>
@@ -122,7 +122,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/ai-features-in-flutter-apps</loc>
+    <loc>https://moheebdev.github.io/blog/ai-features-in-flutter-apps/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/ai-features-in-flutter-apps.jpg</image:loc>
       <image:title>Add AI Features to a Flutter App</image:title>
@@ -130,7 +130,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/fix-ai-api-cost-and-latency</loc>
+    <loc>https://moheebdev.github.io/blog/fix-ai-api-cost-and-latency/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-ai-api-cost-and-latency.jpg</image:loc>
       <image:title>Cut AI API Cost and Latency in Mobile Apps</image:title>
@@ -138,7 +138,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/ai-content-moderation-and-safety</loc>
+    <loc>https://moheebdev.github.io/blog/ai-content-moderation-and-safety/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/ai-content-moderation-and-safety.jpg</image:loc>
       <image:title>AI Content Moderation and Store Safety Rules</image:title>
@@ -146,7 +146,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/before-you-hire-an-app-developer</loc>
+    <loc>https://moheebdev.github.io/blog/before-you-hire-an-app-developer/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/before-you-hire-an-app-developer.jpg</image:loc>
       <image:title>What to Prepare Before You Hire an App Developer</image:title>
@@ -154,7 +154,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/what-affects-app-cost</loc>
+    <loc>https://moheebdev.github.io/blog/what-affects-app-cost/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/what-affects-app-cost.jpg</image:loc>
       <image:title>What Affects Mobile App Cost and Timeline (Complete Guide)</image:title>
@@ -162,7 +162,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/why-flutter-for-your-app</loc>
+    <loc>https://moheebdev.github.io/blog/why-flutter-for-your-app/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/why-flutter-for-your-app.jpg</image:loc>
       <image:title>Why Flutter Is a Good Choice for Business Apps</image:title>
@@ -170,7 +170,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/publishing-on-google-play-and-app-store</loc>
+    <loc>https://moheebdev.github.io/blog/publishing-on-google-play-and-app-store/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/publishing-on-google-play-and-app-store.jpg</image:loc>
       <image:title>Publish on Google Play and the App Store</image:title>
@@ -178,11 +178,11 @@
     </image:image>
   </url>
   <url>
-    <loc>https://moheebdev.github.io/blog/app-maintenance-after-launch</loc>
+    <loc>https://moheebdev.github.io/blog/app-maintenance-after-launch/</loc>
     <image:image>
       <image:loc>https://moheebdev.github.io/blog-covers/photos/app-maintenance-after-launch.jpg</image:loc>
-      <image:title>App Maintenance After Launch: Why You Need It</image:title>
-      <image:caption>After launch maintenance for mobile apps — OS updates, store policy changes, crash fixes, and a practical plan with a Flutter developer.</image:caption>
+      <image:title>App Maintenance After Launch (Flutter Guide)</image:title>
+      <image:caption>Why your Flutter app needs maintenance after launch: Crashlytics, Play Vitals, OS updates, target SDK, plugin upgrades, hotfixes, retainers and a monthly cadence.</image:caption>
     </image:image>
   </url>
 </urlset>

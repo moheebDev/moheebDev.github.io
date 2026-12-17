@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync, copyFileSync, existsSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync, copyFileSync, existsSync, unlinkSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { posts } from '../src/data/posts';
@@ -34,9 +34,7 @@ copyFileSync(join(dist, 'index.html'), join(dist, '404.html'));
 
 const discovery = [
   'sitemap.xml',
-  'sitemap-pages.xml',
   'sitemap-images.xml',
-  'sitemap-index.xml',
   'robots.txt',
   'llms.txt',
   'llms-full.txt',
@@ -45,6 +43,10 @@ const discovery = [
 for (const name of discovery) {
   const src = join(pub, name);
   if (existsSync(src)) copyFileSync(src, join(dist, name));
+}
+for (const stale of ['sitemap-index.xml', 'sitemap-pages.xml']) {
+  const p = join(dist, stale);
+  if (existsSync(p)) unlinkSync(p);
 }
 
 console.log(`SEO pages: ${posts.length} posts + /blog + 404 + discovery files`);
