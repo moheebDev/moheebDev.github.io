@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Play & App Store">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1050" cy="-40" r="220" fill="#ffffff" opacity=".06"/>
+  <circle cx="-40" cy="520" r="180" fill="#ffffff" opacity=".05"/>
+  <g transform="translate(740,140)">
+        <path d="M40 20 C70 40 70 100 40 140 C10 100 10 40 40 20 Z" fill="#60a5fa"/>
+        <circle cx="40" cy="70" r="12" fill="#1e3a8a"/>
+        <path d="M20 110 L5 150 L40 130 L75 150 L60 110" fill="#f97316"/>
+        <rect x="34" y="0" width="12" height="24" rx="4" fill="#93c5fd"/>
+      </g>
+  <text x="64" y="90" fill="#34d399" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="22" letter-spacing="4">PUBLISH</text>
+  <text x="64" y="520" fill="#ffffff" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="48" font-weight="700">Play &amp; App Store</text>
+  <text x="64" y="570" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="18">moheebdev.github.io/blog/publishing-on-google-play-and-app-store</text>
+</svg>

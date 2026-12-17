@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Cross-Platform Apps">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1050" cy="-40" r="220" fill="#ffffff" opacity=".06"/>
+  <circle cx="-40" cy="520" r="180" fill="#ffffff" opacity=".05"/>
+  <g transform="translate(700,140)">
+        <rect x="0" y="20" width="70" height="130" rx="12" fill="#22d3ee" opacity=".35" stroke="#67e8f9" stroke-width="3"/>
+        <rect x="90" y="0" width="70" height="130" rx="12" fill="#22d3ee" opacity=".55" stroke="#a5f3fc" stroke-width="3"/>
+        <rect x="100" y="20" width="50" height="80" rx="4" fill="#083344"/>
+        <rect x="10" y="40" width="50" height="80" rx="4" fill="#083344"/>
+      </g>
+  <text x="64" y="90" fill="#34d399" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="22" letter-spacing="4">FLUTTER</text>
+  <text x="64" y="520" fill="#ffffff" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="48" font-weight="700">Cross-Platform Apps</text>
+  <text x="64" y="570" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="18">moheebdev.github.io/blog/cross-platform-mobile-app-development-flutter</text>
+</svg>

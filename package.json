@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port=5173 --host=0.0.0.0",
-    "build": "vite build",
+    "covers": "node scripts/generate-blog-covers.mjs",
+    "discovery": "tsx scripts/generate-discovery.ts",
+    "build": "node scripts/generate-blog-covers.mjs && tsx scripts/generate-discovery.ts && vite build && tsx scripts/generate-seo.ts",
+    "seo": "tsx scripts/generate-discovery.ts && tsx scripts/generate-seo.ts",
     "preview": "vite preview",
     "clean": "rm -rf dist",
     "lint": "tsc --noEmit"

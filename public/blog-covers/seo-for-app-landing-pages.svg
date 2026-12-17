@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="App Landing Pages">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1050" cy="-40" r="220" fill="#ffffff" opacity=".06"/>
+  <circle cx="-40" cy="520" r="180" fill="#ffffff" opacity=".05"/>
+  <g transform="translate(560,85)">
+        <!-- Browser window -->
+        <rect x="0" y="0" width="560" height="380" rx="18" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+        <rect x="0" y="0" width="560" height="44" rx="18" fill="#1e293b"/>
+        <rect x="0" y="24" width="560" height="20" fill="#1e293b"/>
+        <circle cx="24" cy="22" r="5" fill="#475569"/><circle cx="42" cy="22" r="5" fill="#475569"/><circle cx="60" cy="22" r="5" fill="#475569"/>
+        <rect x="90" y="12" width="360" height="22" rx="8" fill="#0f172a"/>
+        <text x="270" y="27" text-anchor="middle" fill="#64748b" font-family="ui-monospace,monospace" font-size="11">yourapp.com</text>
+        <!-- Landing hero -->
+        <rect x="20" y="60" width="320" height="300" rx="12" fill="#020617"/>
+        <text x="40" y="100" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="12" letter-spacing="2">MOBILE APP</text>
+        <text x="40" y="140" fill="#f8fafc" font-family="ui-sans-serif,system-ui,sans-serif" font-size="26" font-weight="700">Ship faster on</text>
+        <text x="40" y="172" fill="#f8fafc" font-family="ui-sans-serif,system-ui,sans-serif" font-size="26" font-weight="700">Android &amp; iOS</text>
+        <text x="40" y="206" fill="#94a3b8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13">Clear headline · problem → solution · store CTAs</text>
+        <rect x="40" y="230" width="120" height="36" rx="18" fill="#22d3ee"/>
+        <text x="100" y="253" text-anchor="middle" fill="#0f172a" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13" font-weight="700">Get the app</text>
+        <rect x="170" y="230" width="120" height="36" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+        <text x="230" y="253" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13">Learn more</text>
+        <!-- Store badges -->
+        <rect x="40" y="286" width="110" height="32" rx="8" fill="#111827" stroke="#334155"/>
+        <text x="95" y="306" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">Google Play</text>
+        <rect x="160" y="286" width="110" height="32" rx="8" fill="#111827" stroke="#334155"/>
+        <text x="215" y="306" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">App Store</text>
+        <!-- Phone preview on landing -->
+        <rect x="370" y="70" width="150" height="290" rx="24" fill="#020617" stroke="#334155" stroke-width="3"/>
+        <rect x="382" y="96" width="126" height="230" rx="8" fill="#0c4a6e"/>
+        <rect x="400" y="120" width="90" height="10" rx="3" fill="#7dd3fc" opacity=".8"/>
+        <rect x="400" y="144" width="70" height="8" rx="3" fill="#38bdf8" opacity=".45"/>
+        <rect x="400" y="170" width="90" height="60" rx="8" fill="#0369a1" opacity=".6"/>
+        <rect x="400" y="250" width="42" height="42" rx="8" fill="#0284c7" opacity=".5"/>
+        <rect x="448" y="250" width="42" height="42" rx="8" fill="#0ea5e9" opacity=".4"/>
+        <circle cx="445" cy="345" r="10" fill="#1e293b"/>
+      </g>
+  <text x="64" y="90" fill="#34d399" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="22" letter-spacing="4">LANDING · SEO</text>
+  <text x="64" y="520" fill="#ffffff" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="48" font-weight="700">App Landing Pages</text>
+  <text x="64" y="570" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="18">moheebdev.github.io/blog/seo-for-app-landing-pages</text>
+</svg>

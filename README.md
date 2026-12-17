@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Muhammad Moheeb – Portfolio
 
-# Run and deploy your AI Studio app
+Personal portfolio and client guides, live at https://moheebdev.github.io/.
+Built with React, Vite and Tailwind CSS, deployed to GitHub Pages on every push to `main`.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/beee3e7f-796e-412f-8b6b-2246de61f2b3
+```
+npm install
+npm run dev
+```
 
-## Run Locally
+## Editing content
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- Profile, stack, experience, education, awards: `src/data/profile.ts`
+- Projects: `src/data/projects.ts` (put screenshots in `public/` and set `image`)
+- Blog guides: `src/data/posts.ts` (each post is available at `#/blog/<slug>`)

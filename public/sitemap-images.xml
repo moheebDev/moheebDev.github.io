@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://moheebdev.github.io/blog/hire-flutter-developer</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/hire-flutter-developer.jpg</image:loc>
+      <image:title>How to Hire a Flutter Developer (Remote Worldwide)</image:title>
+      <image:caption>Hire a Flutter developer for Android and iOS: skills to check, portfolio proof, remote delivery, MVP cost factors, and how to brief your first Flutter project.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/cross-platform-mobile-app-development-flutter</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/cross-platform-mobile-app-development-flutter.jpg</image:loc>
+      <image:title>Cross-Platform Mobile App Development with Flutter</image:title>
+      <image:caption>When Flutter is the right choice for Android and iOS vs native or React Native — one codebase, UI performance, plugins, and shipping to both stores.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/hire-remote-mobile-app-developer</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/hire-remote-mobile-app-developer.jpg</image:loc>
+      <image:title>How to Hire a Remote Mobile App Developer</image:title>
+      <image:caption>Process for hiring a remote Flutter or mobile app developer: communication, time zones, portfolio checks, contracts, and first sprint expectations.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/fix-play-store-app-store-rejection</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-play-store-app-store-rejection.jpg</image:loc>
+      <image:title>Fix Google Play or App Store Rejection</image:title>
+      <image:caption>App rejected by Google Play or Apple App Store? Fix login for reviewers, privacy policy, permissions, payments, and target SDK issues that cause rejection.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/fix-flutter-app-crash-white-screen</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-flutter-app-crash-white-screen.jpg</image:loc>
+      <image:title>Fix Flutter Crash or White Screen</image:title>
+      <image:caption>Flutter app crashes or shows a white screen on launch — debug release-only crashes, OS updates, null errors, and Crashlytics for production fixes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/fix-slow-flutter-app-and-battery-drain</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-slow-flutter-app-and-battery-drain.jpg</image:loc>
+      <image:title>Fix Slow Flutter App, Jank and Battery Drain</image:title>
+      <image:caption>Slow Flutter app, UI jank, hot phone and battery drain — profile with DevTools, fix rebuilds, lists, images, and background work that kills performance.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/fix-push-notifications-not-working</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-push-notifications-not-working.jpg</image:loc>
+      <image:title>Fix Flutter Push Notifications (FCM &amp; APNs)</image:title>
+      <image:caption>Push notifications not working on Flutter — FCM Android vs APNs iOS, silent after reinstall, foreground-only delivery, and token refresh fixes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/fix-flutter-build-failures</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-flutter-build-failures.jpg</image:loc>
+      <image:title>Fix Flutter Build Failed: Gradle, Xcode, CocoaPods</image:title>
+      <image:caption>Flutter build failed with Gradle conflicts, CocoaPods errors, or Xcode signing — common fixes so Android and iOS builds succeed again.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/fix-api-errors-timeouts-500</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-api-errors-timeouts-500.jpg</image:loc>
+      <image:title>Fix API Timeouts, 401 and 500 Errors in Apps</image:title>
+      <image:caption>Mobile app API timeouts, 401 unauthorized and 500 errors — diagnose backend latency, auth expiry, retries, and how Flutter should handle failures.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/fix-firebase-auth-issues</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-firebase-auth-issues.jpg</image:loc>
+      <image:title>Fix Firebase Auth: Google, Apple Sign-In, OTP</image:title>
+      <image:caption>Firebase Auth issues with Google Sign-In, Apple Sign in, and phone OTP — SHA-1, revoked tokens, OTP not arriving, and Flutter setup mistakes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/backend-nestjs-nodejs-for-flutter</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/backend-nestjs-nodejs-for-flutter.jpg</image:loc>
+      <image:title>Backend for Flutter: Node.js, NestJS and Firebase</image:title>
+      <image:caption>Choose Firebase-only vs NestJS/Node.js API for Flutter apps — auth, roles, file uploads, and a backend structure that scales with your product.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/fix-database-indexes-and-slow-queries</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-database-indexes-and-slow-queries.jpg</image:loc>
+      <image:title>Fix Slow App Database: Indexes and Queries</image:title>
+      <image:caption>App feels slow because of the database — Firestore read costs, MongoDB scans, Postgres without indexes, and backend query fixes that speed the mobile UX.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/aso-google-play-app-store-seo</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/aso-google-play-app-store-seo.jpg</image:loc>
+      <image:title>ASO: Make Your App Findable on Play &amp; App Store</image:title>
+      <image:caption>App Store Optimization for Google Play and Apple — title, subtitle, short description, screenshots and ratings that improve store search visibility.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/seo-for-app-landing-pages</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/seo-for-app-landing-pages.jpg</image:loc>
+      <image:title>SEO for App Landing Pages That Convert</image:title>
+      <image:caption>Structure an app landing page for SEO and clarity: headline, problem–solution, features, store badges, and keywords that match how users search.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/keyword-research-for-apps-and-saas</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/keyword-research-for-apps-and-saas.jpg</image:loc>
+      <image:title>Keyword Research for Apps and SaaS Listings</image:title>
+      <image:caption>Choose store and website keywords from how users search — competitor listings, Autocomplete, and phrases that match your Android/iOS product.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/ai-features-in-flutter-apps</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/ai-features-in-flutter-apps.jpg</image:loc>
+      <image:title>Add AI Features to a Flutter App</image:title>
+      <image:caption>Ship AI in Flutter without the hype — image tools, search, captions, API design, offline vs cloud, and a scoped MVP that users actually use.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/fix-ai-api-cost-and-latency</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/fix-ai-api-cost-and-latency.jpg</image:loc>
+      <image:title>Cut AI API Cost and Latency in Mobile Apps</image:title>
+      <image:caption>AI API bills too high or responses too slow — token limits, caching, queues, image sizing, and Flutter UX patterns that keep chat and tools snappy.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/ai-content-moderation-and-safety</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/ai-content-moderation-and-safety.jpg</image:loc>
+      <image:title>AI Content Moderation and Store Safety Rules</image:title>
+      <image:caption>User-generated and AI-generated content risks for app stores — moderation, safety filters, reporting, and policy checks before Google Play or Apple review.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/before-you-hire-an-app-developer</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/before-you-hire-an-app-developer.jpg</image:loc>
+      <image:title>What to Prepare Before You Hire an App Developer</image:title>
+      <image:caption>Checklist before hiring an app developer: user, problem, must-have features, platforms, budget range, and references so quotes stay accurate.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/what-affects-app-cost</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/what-affects-app-cost.jpg</image:loc>
+      <image:title>What Affects Mobile App Cost and Timeline (Complete Guide)</image:title>
+      <image:caption>Complete guide: what affects mobile app cost and timeline — MVP vs full product, screens, auth, payments, chat, maps, AI, admin, Flutter, design polish and maintenance.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/why-flutter-for-your-app</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/why-flutter-for-your-app.jpg</image:loc>
+      <image:title>Why Flutter Is a Good Choice for Business Apps</image:title>
+      <image:caption>Why businesses pick Flutter for Android and iOS — one codebase, fast UI, plugins, hiring pool, and when native still makes more sense.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/publishing-on-google-play-and-app-store</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/publishing-on-google-play-and-app-store.jpg</image:loc>
+      <image:title>Publish on Google Play and the App Store</image:title>
+      <image:caption>How publishing works on Google Play and Apple App Store — developer accounts, listings, privacy, review times, and a launch-week checklist.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://moheebdev.github.io/blog/app-maintenance-after-launch</loc>
+    <image:image>
+      <image:loc>https://moheebdev.github.io/blog-covers/photos/app-maintenance-after-launch.jpg</image:loc>
+      <image:title>App Maintenance After Launch: Why You Need It</image:title>
+      <image:caption>After launch maintenance for mobile apps — OS updates, store policy changes, crash fixes, and a practical plan with a Flutter developer.</image:caption>
+    </image:image>
+  </url>
+</urlset>
